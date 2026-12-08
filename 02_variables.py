@@ -10,7 +10,7 @@ is_married = True
 skills = ['Android', 'Laravel', 'Dot Net', 'Java', 'Python']
 person_info = {
     'firstname': 'Akbar',
-    'lastname': 'Javid',
+    'lastname': 'Khan',
     'country': 'Pakistan',
     'city': 'Multan'
 }
